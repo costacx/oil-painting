@@ -2,6 +2,10 @@
 
 **An oil painting animation skill for AI agents.** You draw flat shapes, and thousands of knife and brush strokes paint them again, with height, streaks and light, on a canvas with its frame. The strokes follow the edges of what they paint. A big brush can do the work in front of you. All in code: no image generator, no filters over footage.
 
+<p align="center"><a href="https://skillshubmcp.com/en/skill/videos/"><img src="https://raw.githubusercontent.com/costacx/claymation/main/media/skillshub-videos-en.jpg" width="800" alt="SkillsHub MCP: Claude skills for making videos. Styles, skills and tools to create, animate and edit"></a></p>
+
+<p align="center"><b>Looking for many more styles?</b> Visit <a href="https://skillshubmcp.com/en/skill/videos/">SkillsHub MCP</a>: visual styles, skills and tools to create, animate and edit videos with Claude, each one with its own page.</p>
+
 <p align="center"><img src="media/demo.webp" width="300" alt="A brush paints a field and a robot on a canvas in a gold frame. It paints a storm over the robot, and the robot takes the brush and paints a sun"></p>
 
 <p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
@@ -109,3 +113,9 @@ They install the same way: `npx skills add costacx/<name>`.
 Made by Ricardo Xalma, [CostaCX](https://costacx.com).
 
 MIT licensed. See [NOTICE](NOTICE.md) for the font and the CostaCX brand.
+
+## ¿Hablas español?
+
+<p align="center"><a href="https://skillshubmcp.com/skill/videos/"><img src="https://raw.githubusercontent.com/costacx/claymation/main/media/skillshub-videos-es.jpg" width="800" alt="SkillsHub MCP: skills de Claude para hacer vídeos. Estilos, skills y herramientas para crear, animar y editar"></a></p>
+
+<p align="center"><b>¿Buscas muchos más estilos?</b> Entra en <a href="https://skillshubmcp.com/skill/videos/">SkillsHub MCP</a>: estilos visuales, skills y herramientas para crear, animar y editar vídeos con Claude, cada uno con su ficha.</p>
